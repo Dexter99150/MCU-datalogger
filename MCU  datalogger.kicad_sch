@@ -2370,7 +2370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22 pF"
 			(at 165.1 78.7399 0)
 			(effects
 				(font
@@ -2404,6 +2404,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 161.29 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2440,7 +2448,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 128.27 59.6899 0)
 			(effects
 				(font
@@ -2474,6 +2482,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 125.73 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2510,7 +2526,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 Mhz"
 			(at 180.34 77.4699 90)
 			(effects
 				(font
@@ -2544,6 +2560,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 176.53 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2580,7 +2604,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22 pF"
 			(at 165.1 95.2499 0)
 			(effects
 				(font
@@ -2616,6 +2640,14 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 161.29 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4037b169-50f6-450d-bebc-7eeadd8e80e0")
 		)
@@ -2649,7 +2681,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 161.29 55.88 90)
 			(effects
 				(font
@@ -2682,6 +2714,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 161.29 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2718,7 +2758,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 110.49 157.4799 0)
 			(effects
 				(font
@@ -2752,6 +2792,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 107.95 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3165,7 +3213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 116.84 59.6899 0)
 			(effects
 				(font
@@ -3199,6 +3247,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 114.3 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3314,7 +3370,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "32.76 KHz"
 			(at 36.83 69.8499 90)
 			(effects
 				(font
@@ -3348,6 +3404,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 33.02 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3384,7 +3448,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 121.92 157.4799 0)
 			(effects
 				(font
@@ -3418,6 +3482,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 119.38 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3454,7 +3526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1 uF"
 			(at 143.51 58.4199 0)
 			(effects
 				(font
@@ -3488,6 +3560,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 139.7 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3700,7 +3780,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100 nF"
 			(at 252.73 53.7209 0)
 			(effects
 				(font
@@ -3736,6 +3816,14 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 248.92 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e4432ddb-b07f-4456-9fbb-ff8a42748147")
 		)
@@ -3769,7 +3857,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 190.5 93.98 90)
 			(effects
 				(font
@@ -3802,6 +3890,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 190.5 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3837,7 +3933,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1 uF"
 			(at 173.99 40.64 90)
 			(effects
 				(font
@@ -3870,6 +3966,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 173.99 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4202,7 +4306,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 247.65 86.3599 0)
 			(effects
 				(font
@@ -4238,6 +4342,14 @@
 				(hide yes)
 			)
 		)
+		(property "Purpose" ""
+			(at 245.11 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "308876a5-d995-46eb-a356-703afcbea204")
 		)
@@ -4255,7 +4367,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery")
-		(at 261.62 53.34 0)
+		(at 267.97 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4264,7 +4376,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb091b8f-58b2-4e27-a075-143c9d9d79bf")
 		(property "Reference" "BT1"
-			(at 265.43 51.4984 0)
+			(at 271.78 55.3084 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4273,7 +4385,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 265.43 54.0384 0)
+			(at 271.78 57.8484 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4282,7 +4394,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 51.816 90)
+			(at 267.97 55.626 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4291,7 +4403,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 261.62 51.816 90)
+			(at 267.97 55.626 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4300,7 +4412,7 @@
 			)
 		)
 		(property "Description" "Multiple-cell battery"
-			(at 261.62 53.34 0)
+			(at 267.97 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
