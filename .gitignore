@@ -2,3 +2,5 @@ fp-info-cache
 MCU  datalogger-backups/*
 MCUdataloggerGerber/*
 .DS_Store
+2layer_MCU_Datalogger_Gerbers/*
+4layer_MCU_Datalogger_Gerbers/*
