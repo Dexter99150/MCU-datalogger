@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "be0b37b2-532c-49ad-b7cd-fed385e0063f")
+	(uuid "da693a86-8453-4d43-a989-aeb8876eb856")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -1351,7 +1351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Purpose" "I2C"
+		(property "Purpose" "UART"
 			(at 143.51 105.41 0)
 			(effects
 				(font
