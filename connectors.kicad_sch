@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "18f98e21-4b0f-469b-89ef-f2003274e1d4")
+	(uuid "9922c405-eb5e-4a56-be1f-e8248b27da85")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -959,86 +959,258 @@
 			(embedded_fonts no)
 		)
 	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Pin")
-		(at 140.97 97.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a37433c1-e8c1-4b60-8bd8-4e020ab59de8")
-		(property "Reference" "J2"
-			(at 141.605 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 120.65 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "Conn_01x04_Pin"
-			(at 141.605 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "04c68ee3-e430-41c5-821e-8a7b384addd8")
+	)
+	(hierarchical_label "D2"
+		(shape bidirectional)
+		(at 90.17 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 140.97 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(uuid "0d1a8212-0089-4fd0-b091-ab5dfe2e8bb9")
+	)
+	(hierarchical_label "D3"
+		(shape bidirectional)
+		(at 90.17 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Datasheet" "~"
-			(at 140.97 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(uuid "0d493a9c-7022-4027-b966-57809903a582")
+	)
+	(hierarchical_label "MISO"
+		(shape output)
+		(at 115.57 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 140.97 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+		(uuid "17651437-d0b1-4944-ba18-ea00786e12aa")
+	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 128.27 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Purpose" "Serial UART"
-			(at 143.51 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "1fa88154-e05b-4556-babb-1cc3e12a4db9")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 146.05 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(pin "2"
-			(uuid "8d3ff22f-0fd6-470d-b34a-3c64a2c4f9be")
-		)
-		(pin "3"
-			(uuid "019bf06d-eebc-4bed-ba15-6fd21eb7de18")
-		)
-		(pin "4"
-			(uuid "5dd56072-0cea-45d0-8949-5c308f0c2be7")
-		)
-		(pin "1"
-			(uuid "b6b3a05f-fb06-4a4c-a3c2-29a6e079067a")
-		)
-		(instances
-			(project "MCU  datalogger"
-				(path "/e589f624-c01e-4840-a6c6-c0166596e010/4bda0d33-b6bf-4579-9f63-35c81add162a"
-					(reference "J2")
-					(unit 1)
-				)
+		(uuid "278c669b-99e9-47c3-8ffd-dc11963318b4")
+	)
+	(hierarchical_label "D8"
+		(shape bidirectional)
+		(at 90.17 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
+		(uuid "31807942-74c0-455e-9239-fea6330b6a87")
+	)
+	(hierarchical_label "D6"
+		(shape bidirectional)
+		(at 90.17 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d191954-8646-4358-946f-de35da3215ac")
+	)
+	(hierarchical_label "TX"
+		(shape output)
+		(at 146.05 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56a9c90b-def7-456f-a9c8-7b0ddda0cf7e")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 90.17 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57142941-87be-43e3-a29d-c600836077f5")
+	)
+	(hierarchical_label "D4"
+		(shape bidirectional)
+		(at 90.17 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "612281df-94b6-4e31-b9f0-cd450551e015")
+	)
+	(hierarchical_label "D5"
+		(shape bidirectional)
+		(at 90.17 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e7775fb-8d14-4418-9a65-f61e5d7c5c06")
+	)
+	(hierarchical_label "RX"
+		(shape input)
+		(at 146.05 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8859b50b-3e1a-419e-97b9-680b08fcf4ed")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 120.65 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9399f690-16dc-45e6-8819-95a5e5ccfde0")
+	)
+	(hierarchical_label "SCK"
+		(shape passive)
+		(at 115.57 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b1ed635-1ca2-4117-9447-babbac8bec2b")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 120.65 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d811626-48e2-40b3-aaf0-8057a29e11d7")
+	)
+	(hierarchical_label "RESET"
+		(shape passive)
+		(at 115.57 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f2cf543-a6b6-4328-ab3e-776b1a7d6dd4")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 146.05 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9eb609d-a86d-46d1-8aea-b7577e40b491")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 128.27 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d7d0e829-8aee-441e-852a-22ee6db27c93")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 90.17 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da013f37-cae7-44dc-ab37-18067eb7579e")
+	)
+	(hierarchical_label "D7"
+		(shape bidirectional)
+		(at 90.17 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dac2ac85-ecb1-4831-be64-d01d32c2ed3e")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 128.27 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea729303-5f07-4640-a00b-bcf5813b7f33")
+	)
+	(hierarchical_label "Vcc"
+		(shape passive)
+		(at 120.65 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed59fc36-b7de-4ebc-9826-d47099305847")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
@@ -1122,6 +1294,87 @@
 			(project ""
 				(path "/e589f624-c01e-4840-a6c6-c0166596e010/4bda0d33-b6bf-4579-9f63-35c81add162a"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 140.97 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd2b70b9-9ca5-4ba9-949b-f06d92ee4190")
+		(property "Reference" "J2"
+			(at 141.605 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 141.605 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 140.97 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 140.97 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 140.97 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purpose" "I2C"
+			(at 143.51 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8acb97bb-96a3-45f8-a0b8-70c5fff8b9a6")
+		)
+		(pin "3"
+			(uuid "98afcc72-abae-4767-9e40-1edd09efa963")
+		)
+		(pin "4"
+			(uuid "68e09a8f-9e7f-4cfb-93c7-aeac732b7d4d")
+		)
+		(pin "1"
+			(uuid "0a9e2f15-ff31-4206-8036-64efd2b06a29")
+		)
+		(instances
+			(project "MCU  datalogger"
+				(path "/e589f624-c01e-4840-a6c6-c0166596e010/4bda0d33-b6bf-4579-9f63-35c81add162a"
+					(reference "J2")
 					(unit 1)
 				)
 			)
